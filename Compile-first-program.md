@@ -20,7 +20,7 @@ In Code::Blocks creating project should look like this:
 
 The above code should be automatically added to the project in `main.cpp` file. 
 
-To compile simply click: `Build` -> `Run` -> `Yes`
+To run your first program simply click: `Build` -> `Run` -> `Yes`
 
 ## 3. Admire
 If it works, nothing will stop you. `:)`
