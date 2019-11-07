@@ -17,11 +17,11 @@ int main()
 ```
 In Code::Blocks creating project should like like this:
 
-File -> New -> Project... -> Console Application -> Go -> C++ -> Next -> _enter paths_ -> Next -> Finish
+`File` -> `New` -> `Project...` -> `Console Application` -> `Go` -> `C++` -> `Next` -> _enter paths_ -> `Next` -> `Finish`
 
-The above code should be automatically added to the project in main.cpp file. 
+The above code should be automatically added to the project in `main.cpp` file. 
 
-To compile simply click: Build -> Run -> Yes
+To compile simply click: `Build` -> `Run` -> `Yes`
 
 ## 3. Admire
 If it works, nothing will stop you. :)
