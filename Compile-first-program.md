@@ -1,5 +1,4 @@
 # Compile first program
-
 ## 1. Install IDE/text editor and compilator of your choice
 If in doubt I recommend Code::Blocks for its simplicity. Instructions can be found here: http://wiki.codeblocks.org/index.php/Installing_Code::Blocks
 
@@ -25,3 +24,5 @@ To compile simply click: `Build` -> `Run` -> `Yes`
 
 ## 3. Admire
 If it works, nothing will stop you. :)
+***
+[<- Home](https://github.com/Onchao/cpp-course/wiki)
