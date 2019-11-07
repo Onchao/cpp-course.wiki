@@ -14,7 +14,7 @@ int main()
     return 0;
 }
 ```
-In Code::Blocks creating project should like like this:
+In Code::Blocks creating project should look like this:
 
 `File` -> `New` -> `Project...` -> `Console Application` -> `Go` -> `C++` -> `Next` -> _enter paths_ -> `Next` -> `Finish`
 
