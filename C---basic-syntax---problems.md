@@ -1,7 +1,7 @@
 # C++ basic syntax - problems
 
 ### Problem 1. Inline swap
-Edit the code so that `a` and `b` values are swapped.
+Edit the code so that it swaps `a` and `b` values.
 ``` c++
 #include <iostream>
 using namespace std;
