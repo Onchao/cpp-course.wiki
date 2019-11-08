@@ -15,11 +15,11 @@ Bit sizes depend on the architecture and can be checked with `sizeof(int/char/..
   - `double` [128 bits]
 
 Modifiers include:
-* `const` - variable can't be modified
+* `const` - variable can't change its value
 * `unsigned` - variable has unsigned representation
 * `signed` - variable has signed representation (default) 
 
-### Example
+Example:
 ``` c++
 #include <iostream>
 using namespace std;
@@ -44,9 +44,124 @@ int main()
     return 0;
 }
 ```
-More information about primitive data types https://en.cppreference.com/w/cpp/language/types
+## Operators
+* arithmetic operators
+    - `+`, `-`, `*`, `/` - intuitive   
+    - `%` remainder of division (`8%3` equals `2`)
+    - `++` increases number by 1
+    - `--` decreases number by 1
+* relational operators
+    - `==` equals
+    - `!=` not equals
+    - `<`, `>` smaller, bigger
+    - `<=`, `>=` smaller or equals, bigger or equals
+* logic operators
+    - `&&` and
+    - `||` or
+    - `!` negation
+* assignment operators
+    - `=` assignment
+    - `+=` add and assign (results of `x = x + 5` and `x += 5` will be the same)
+    - `-=`, `*=`, `/=` `%=` similar to above
+* bitwise operators
+    - `&`, `|`, `<<`, `>>`, `~`, `^`
+* ternary operator
+    - `?:`
+
+**Note:** `=` and `==` are not the same. It is one of the most common and hard to find bugs.
+
+## Selection statements
+`if`, `if else`, `else`, `switch` serve to specify what has to be done by a program and what has not
+
+### `if`, `if else`, `else` statements
+Syntax:
+``` c++
+if (condition)
+{
+    // Executes this block if
+    // condition is true
+}
+else if (condition)
+{
+    // Executes 
+***
+this block if
+    // condition is true AND previous conditions weren't true
+}
+.
+.
+else
+{
+    // Executes this block if
+    // previous conditions weren't true
+}
+```
+Example:
+``` c++
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int number;
+    cout << "number to check: ";
+    cin >> number;
+    if (number > 0)
+        cout << number << " is positive" << endl;
+    else if (number < 0)
+        cout << number << " is negative" << endl;
+    else
+        cout << number << " is zero" << endl;
+}
+```
+### `switch` statement
+`switch` provides cleaner syntax with multiple conditions.
+
+Syntax:
+``` c++
+switch (n)
+{
+    case 45: // code to be executed if n = 45;
+        break;
+    case 23: // code to be executed if n = 23;
+        break;
+    default: // code to be executed if n doesn't match any cases
+}
+```
+
+Example:
+``` c++
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int day = 3; // feel free to change
+    cout << "it is "
+    switch (day) {
+    case 1:
+        cout << "Monday";
+        break;
+    case 2:
+        cout << "Tuesday";
+        break;
+    case 3:
+        cout << "Wednesday";
+        break;
+    case 4:
+        cout << "Thursday";
+        break;
+    case 5:
+        cout << "Friday";
+        break;
+    default:
+        cout << "Weekend";
+}
+```
+**Note:** `break`s are obligatory in most of cases
 
 ## Loops
+Loops specify how many times the block of code has to be executed. 
 ### `for` loop
 ``` c++
 for (initialization expr; test expr; update expr)
@@ -78,7 +193,7 @@ do
 **Note:** In `do while` loop the loop body will execute at least once.
 
 
-### Example
+Example:
 ``` c++
 #include <iostream>
 using namespace std;
@@ -114,3 +229,6 @@ int main()
     return 0;
 }
 ```
+Additional flow control:
+* `break` - can be used to leave the **outermost** loop immadiently
+* `continue` - can be used to start new cycle of the **outermost** loop immadiently# C++ keywords
