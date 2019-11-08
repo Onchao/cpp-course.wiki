@@ -1,4 +1,4 @@
-# C++ keywords
+# C++ basic syntax
 
 ## Primitive data types
 Bit sizes depend on the architecture and can be checked with `sizeof(int/char/...)`. Usually (on 64-bit systems) are following.
@@ -231,4 +231,10 @@ int main()
 ```
 Additional flow control:
 * `break` - can be used to leave the **outermost** loop immadiently
-* `continue` - can be used to start new cycle of the **outermost** loop immadiently# C++ keywords
+* `continue` - can be used to start new cycle of the **outermost** loop immadiently
+
+## Own names
+* obviously can't be C++ keywords but can contain them
+* can't have a number as the first character
+* shouldn't start with __ (double underscore) unless you know what you are doing 
+* name should describe value it has `result`, `count`, `sum`, `nameOfCat`, `name_of_cat`
