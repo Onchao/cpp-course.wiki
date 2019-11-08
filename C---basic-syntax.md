@@ -68,6 +68,9 @@ int main()
 * ternary operator
     - `?:`
 
+**Note:** Remember that you can also include parentheses `(` `)` to your expressions.
+
+
 **Note:** `=` and `==` are not the same. It is one of the most common and hard to find bugs.
 
 ## Selection statements
