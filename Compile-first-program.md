@@ -24,5 +24,3 @@ To run your first program simply click: `Build` -> `Run` -> `Yes`
 
 ## 3. Admire
 If it works, nothing will stop you. `:)`
-***
-[<- Home](https://github.com/Onchao/cpp-course/wiki)
