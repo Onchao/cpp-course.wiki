@@ -5,5 +5,6 @@
 1. [C++ basic syntax](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax)
 
 ## Problems
-0. [C++ basic syntax - problems] https://github.com/Onchao/cpp-course/wiki/C---basic-syntax---problems
+0. \---
+1. [C++ basic syntax - problems](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax---problems)
 
