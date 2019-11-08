@@ -1,7 +1,9 @@
 # C++ and algorithms
 
-## Materials for the course:
-* [Compile first program](https://github.com/Onchao/cpp-course/wiki/Compile-first-program)
-* [C++ basic syntax](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax)
+## Tutorial
+0. [Compile first program](https://github.com/Onchao/cpp-course/wiki/Compile-first-program)
+1. [C++ basic syntax](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax)
 
+## Problems
+0. [C++ basic syntax - problems] https://github.com/Onchao/cpp-course/wiki/C---basic-syntax---problems
 
