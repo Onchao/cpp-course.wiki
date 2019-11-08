@@ -238,6 +238,6 @@ Additional flow control:
 
 ## Own names
 * obviously can't be C++ keywords but can contain them
-* can't have a number as the first character
+* can't have a number as a first character
 * shouldn't start with __ (double underscore) unless you know what you are doing 
 * name should describe value it has `result`, `count`, `sum`, `nameOfCat`, `name_of_cat`
