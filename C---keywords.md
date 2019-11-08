@@ -22,10 +22,30 @@ Use `int` for ordinary cases.
 
 ### Examples
 ``` c++
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int sum = 56;
+    char letter = 'b';
+    char notLetter = 98;
+    char haha = 1;
+    const bool isItBoring = false;
+    const double PI = 3.14159265358979323846;
+
+    cout << "sum = " << sum << endl;
+    cout << "letter = " << letter << endl;
+    cout << "notLetter = " << notLetter << endl;
+    cout << "haha = " << haha << endl;
+    cout << "isItBoring = " << isItBoring << endl;
+    cout << "PI = " << PI << endl;
+    return 0;
+}
 
 
 ```
 `const` variables can't be modified.
-For more informations check https://en.cppreference.com/w/cpp/language/types
 
+More information about primitive data types https://en.cppreference.com/w/cpp/language/types
 
