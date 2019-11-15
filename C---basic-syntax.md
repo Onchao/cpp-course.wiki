@@ -233,8 +233,8 @@ int main()
 }
 ```
 Additional flow control:
-* `break` - can be used to leave the **outermost** loop immadiently
-* `continue` - can be used to start new cycle of the **outermost** loop immadiently
+* `break` - can be used to leave the **outermost** loop immediately
+* `continue` - can be used to start new cycle of the **outermost** loop immediately
 
 ## Own names
 * obviously can't be C++ keywords but can contain them
