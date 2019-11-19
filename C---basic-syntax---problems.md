@@ -52,7 +52,7 @@ output 2: `2 2 3`
 ***
 
 ### Problem 4. Calculator
-Given two non-negative integers and a math operator `+` `-` `*` `/` print the result. You can assume that between numbers and operator are spaces. `/` should be handled as a division with remainder. Make sure that the program doesn't divide by 0 (check what happens). See examples.
+Given two non-negative integers and a math operator `+` `-` `*` `/` print the result of math operation. You can assume that between numbers and operator are spaces. `/` should be handled as a division with remainder. Make sure that the program doesn't divide by 0 (check what happens). See examples.
 
 input 1: `5 + 4` \
 output 1: `= 9`
