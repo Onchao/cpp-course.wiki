@@ -65,6 +65,7 @@ int main()
     - `-=`, `*=`, `/=` `%=` similar to above
 * bitwise operators
     - `&`, `|`, `<<`, `>>`, `~`, `^`
+    - `&=`, `|=`, `<<=`, `>>=`, `~=`, `^=` bitwise operator with assignment
 * ternary operator
     - `?:`
 
