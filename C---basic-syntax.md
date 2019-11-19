@@ -87,9 +87,7 @@ if (condition)
 }
 else if (condition)
 {
-    // Executes 
-***
-this block if
+    // Executes this block if
     // condition is true AND previous conditions weren't true
 }
 .
