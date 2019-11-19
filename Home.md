@@ -2,7 +2,7 @@
 
 ## Tutorial
 0. [Compile first program](https://github.com/Onchao/cpp-course/wiki/Compile-first-program)
-1. [Primitive types and operators](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax)
+1. [Primitive types and operators](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types-and-operators)
 2. [Ifs, loops, names](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names)
 ## Problems
 0. \---
