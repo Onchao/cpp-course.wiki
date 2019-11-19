@@ -2,9 +2,9 @@
 
 ## Tutorial
 0. [Compile first program](https://github.com/Onchao/cpp-course/wiki/Compile-first-program)
-1. [C++ basic syntax](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax)
-
+1. [Primitive types and operators](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax)
+2. [Ifs, loops, names](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names)
 ## Problems
 0. \---
-1. [C++ basic syntax - problems](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax---problems)
-
+1. [Primitive types and operators - problems](https://github.com/Onchao/cpp-course/wiki/C---basic-syntax---problems)
+2. [Ifs, loops, names - problems](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems)
