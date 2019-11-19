@@ -69,7 +69,7 @@ output 4: `Undefined!`
 ***
 
 
-### Problem 3. Inline primality
+### Problem 5. Inline primality
 Check if the nonnegative integer number is prime. Print `YES` or `NO`.
 
 input 1: `1` \
@@ -86,7 +86,7 @@ output 4: `NO`
 
 ***
 
-### Problem 4. Strong parity
+### Problem 6. Strong parity
 Check how many times positive integer number can be divided by 2 without remainder.
 
 input 1: `5` \
@@ -100,7 +100,7 @@ output 3: `2`
 
 ***
 
-### Problem 5. Make a game "Guess my number"
+### Problem 7. Make a game "Guess my number"
 
 In this game, the computer chooses a random number between 1 and 100, and the player tries to guess the number. Each time the player enters a guess, the computer tells him whether the guess is too high, too low, or right. Once the player guesses the number, the game is over.
 
