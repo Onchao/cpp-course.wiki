@@ -1,4 +1,4 @@
-# C++ basic syntax
+# Primitive data types and operators
 
 ## Primitive data types
 Bit sizes depend on the architecture and can be checked with `sizeof(int/char/...)`. Usually (on 64-bit systems) are following.
