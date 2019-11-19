@@ -1,4 +1,4 @@
-# C++ basic syntax - problems
+# Primitive data types and operators - problems
 
 ### Problem 1. Inline swap
 Edit the code so that it swaps `a` and `b` values.
