@@ -26,7 +26,7 @@ output 2: `2 2 3`
 ***
 
 ### Problem 3. Calculator
-Given two non-negative integers and a math operator `+` `-` `*` `/` print the result of math operation. You can assume that between numbers and operator are spaces. `/` should be handled as a division with remainder. Make sure that the program doesn't divide by 0 (check what happens). See examples.
+Given two non-negative integers and a math operator `+` `-` `*` `/` print the result of a math operation. You can assume that between numbers and operator are spaces. `/` should be handled as a division with remainder. Make sure that the program doesn't divide by 0 (check what happens). See examples.
 
 input 1: `5 + 4` \
 output 1: `= 9`
@@ -43,20 +43,24 @@ output 4: `Undefined!`
 ***
 
 
-### Problem 4. Inline primality
-Check if the nonnegative integer number is prime. Print `YES` or `NO`.
+### Problem 4. Rectangle X
+Given two positive integer numbers draw a rectangle of `X`-es.
 
-input 1: `1` \
-output 1: `NO`
+input 1: `2 2` \
+output 1:
+```
+XX
+XX
+```
 
-input 2: `2`\
-output 2: `YES`
+input 2: `3 6`\
+output 2:
+```
+XXXXXX
+XXXXXX
+XXXXXX
+```
 
-input 3: `3`\
-output 3: `YES`
-
-input 4: `25`\
-output 4: `NO`
 
 ***
 
