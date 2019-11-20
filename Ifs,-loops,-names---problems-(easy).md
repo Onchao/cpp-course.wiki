@@ -1,4 +1,4 @@
-# Ifs, loops, names - problems
+# Ifs, loops, names - problems (easy)
 
 ### Problem 1. Not by 6
 Given an integer check if it is divisible by 2 or 3 and not by 6. Print `YES` or `NO`
