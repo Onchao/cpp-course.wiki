@@ -30,8 +30,8 @@ expected output 2: `2`
 example input 3: 
 ```
 7
--7 45 8 -21 6 13 23
-23 -21 13 6 -7 8
+-7 45 8 -21 8 6 12
+12 -21 8 6 -7 8
 ```
 expected output 3: `45`
 
