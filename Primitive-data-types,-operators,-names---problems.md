@@ -1,4 +1,4 @@
-# Primitive data types and operators - problems
+# Primitive data types, operators, names - problems
 
 ### Problem 1. Inline swap
 Edit the code so that it swaps `a` and `b` values.
