@@ -1,7 +1,7 @@
 # If, switch - problems (harder)
 
 ### Problem 1. Rectangle on plane
-You are given four different points on the plane each in the new line. Check if they form a rectangle. Print `YES` or `NO`.
+You are given four different points (x,y) on the plane each in the new line. Additionally, any three of them are not on the same line. Check if they form a rectangle. Print `YES` or `NO`.
 
 example input 1: 
 ```
