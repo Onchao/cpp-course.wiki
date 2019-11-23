@@ -1,4 +1,4 @@
-
+# Loops - problems (easy)
 ### Problem 1. Rectangle X
 Given two positive integer numbers draw a rectangle of `X`-es.
 
