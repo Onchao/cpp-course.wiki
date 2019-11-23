@@ -6,6 +6,6 @@
 2. [Ifs, loops, names](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names)
 ## Problems
 0. \---
-1. Primitive types and operators: [very easy](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types-and-operators---problems)
-2. Ifs, loops, names: [very easy](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems-(easy)) / 
-[easy](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems-(harder))
+1. Primitive types and operators: [easy](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types-and-operators---problems)
+2. Ifs, loops, names: [easy](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems-(easy)) / 
+[harder](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems-(harder))
