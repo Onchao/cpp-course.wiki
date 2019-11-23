@@ -3,7 +3,7 @@
 ## Tutorial
 0. [Compile first program](https://github.com/Onchao/cpp-course/wiki/Compile-first-program)
 1. [Primitive data types, operators, names](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types,-operators,-names)
-2. [Ifs, switch](https://github.com/Onchao/cpp-course/wiki/Ifs,-switch)
+2. [If, switch](https://github.com/Onchao/cpp-course/wiki/If,-switch)
 3. [Loops](https://github.com/Onchao/cpp-course/wiki/Loops)
 ## Problems
 0. \---
