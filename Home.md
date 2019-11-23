@@ -3,9 +3,9 @@
 ## Tutorial
 0. [Compile first program](https://github.com/Onchao/cpp-course/wiki/Compile-first-program)
 1. [Primitive data types, operators, names](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types,-operators,-names)
-2. [Ifs, loops, names](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names)
+2. [Ifs, loops, names](https://github.com/Onchao/cpp-course/wiki/Ifs)
 ## Problems
 0. \---
 1. Primitive data types, operators, names: [easy](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types,-operators,-names---problems)
 2. Ifs, loops, names: [easy](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems-(easy)) / 
-[harder](https://github.com/Onchao/cpp-course/wiki/Ifs,-loops,-names---problems-(harder))
+[harder](https://github.com/Onchao/cpp-course/wiki/Ifs---problems-(harder))
