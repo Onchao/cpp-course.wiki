@@ -1,4 +1,4 @@
-# Ifs, loops, names
+# Ifs, loops
 
 ## Selection statements
 `if`, `if else`, `else`, `switch` serve to specify what has to be done by a program and what has not
@@ -160,10 +160,3 @@ int main()
 Additional flow control:
 * `break` - can be used to leave the **outermost** loop immediately
 * `continue` - can be used to start a new cycle of the **outermost** loop immediately
-
-## Own names
-* obviously can't be C++ keywords but can contain them
-* can't have a number as a first character
-* shouldn't start with __ (double underscore) unless you know what you are doing 
-* name should describe value it has `result`, `count`, `sum`, `nameOfCat`, `name_of_cat`
-* must be unambiguously recognizable by the compiler in its namespace scope (kind of unique but it is tough)
