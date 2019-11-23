@@ -1,6 +1,5 @@
 # If, switch
 
-## Selection statements
 `if`, `if else`, `else`, `switch` serve to specify what has to be done by a program and what has not
 
 ### `if`, `if else`, `else` statements
