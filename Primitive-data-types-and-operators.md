@@ -1,4 +1,4 @@
-# Primitive data types and operators
+# Primitive data types, operators, names
 
 ## Primitive data types
 Bit sizes depend on the architecture and can be checked with `sizeof(int/char/...)`. Usually (on 64-bit systems) are following.
@@ -72,3 +72,10 @@ int main()
 **Note:** Remember that you can also include parentheses `(` `)` to your expressions.
 
 **Note:** `=` and `==` are not the same. It is one of the most common and hard to find bugs.
+
+## Own names
+* obviously can't be C++ keywords but can contain them
+* can't have a number as a first character
+* shouldn't start with __ (double underscore) unless you know what you are doing 
+* name should describe value it has `result`, `count`, `sum`, `nameOfCat`, `name_of_cat`
+* must be unambiguously recognizable by the compiler in its namespace scope (kind of unique but it is tough)
