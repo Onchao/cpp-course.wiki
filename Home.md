@@ -8,7 +8,7 @@
 ## Problems
 0. \---
 1. Primitive data types, operators, names: [easy](https://github.com/Onchao/cpp-course/wiki/Primitive-data-types,-operators,-names---problems)
-2. Ifs, switch: [easy](https://github.com/Onchao/cpp-course/wiki/If,-switch---problems-(easy)) / 
+2. If, switch: [easy](https://github.com/Onchao/cpp-course/wiki/If,-switch---problems-(easy)) / 
 [harder](https://github.com/Onchao/cpp-course/wiki/If,-switch---problems-(harder))
 3. Loops: [easy](https://github.com/Onchao/cpp-course/wiki/Loops---problems-(easy)) / 
 [harder](https://github.com/Onchao/cpp-course/wiki/Loops---problems-(harder))
