@@ -16,7 +16,7 @@ expected output 1: `2`
 ***
 
 ### Problem 2. Two towers
-You are a builder of two towers. Sauron wants to have both towers of equal height and of width 1. A squad of goblins will deliver you `n` blocks of sizes 1x1 (`1`) and 1x2 (`2`). For example from blocks `2 2 1 2` you could build a tower of height `7`. Decide if you should `Run!` for your life or `Build!` towers.
+You are a builder of two towers. Sauron wants to have both towers of equal height and of width 1. A squad of goblins will deliver you `n` blocks of sizes 1x1 (`1`) and 1x2 (`2`). For example from blocks `2 2 1 2` you could build a tower of height `7`. Decide if you should `Run!` for your life or you can `Build!` towers for Sauron.
 
 The first line of input consists of one integer `n` >= 2 (number of blocks).\
 The second line consists of `n` numbers `1` or `2` which stands for sizes of blocks. 
