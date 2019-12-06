@@ -22,7 +22,7 @@ After the declaration of an array, its elements can be accessed using `name[inde
 
 Example:
 ``` c++
-#include<iostream>
+#include <iostream>
 using namespace std;
 
 int main()
@@ -52,6 +52,62 @@ return_type function_name(arg1_type arg1_name, arg2_type arg2_name) // can have 
 	return something; // something have to be of type return_type
 }
 ```
+**Note:** `void` type states for a function that doesn't return a value. You can still exit function at any time by calling `return;`.
 
+Function `maximum` returns maximum of two numbers:
+``` c++
+#include <iostream>
+using namespace std;
+
+int maximum(int x, int y)
+{
+	if (x > y)
+		return x;
+	return y;
+}
+
+int main()
+{
+	int a, b;
+	cin >> a >> b;
+	
+	int max = maximum(a, b);
+	cout << "max: " << max << endl;
+	cout << "max2: " << maximum(a, b) << endl;
+}
+```
+Arguments of functions can be also arrays:
+
+``` c++
+#include <iostream>
+using namespace std;
+
+void print(int* a, int n)
+{
+	for (int i = 0; i < n; i++)
+		cout << a[i] << " ";
+	cout << endl;
+}
+
+int main()
+{	
+	cout << "5 numbers please: ";
+	int arr[5];
+	for (int i = 0; i < 5; i++)
+		cin >> arr[i];
+	
+	int n;
+	for (;;)
+	{
+		cout << "how many do you want to print? ";
+		cin >> n;
+		print(arr, n);
+	}
+	
+	return 0;
+}
+```
+
+### I recommend reading about `string`s. We skip them on that course for there are more interesting things. 
 
 
