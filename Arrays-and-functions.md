@@ -1,7 +1,7 @@
 # Arrays and functions
 
 ## Arrays
-An array in C or C++ is a collection of items stored at contiguous memory locations and elements can be accessed using indices of an array.
+An array in is a collection of items stored at contiguous memory locations and elements can be accessed using indices of an array.
 
 ### Declaration
 Declaration of the array consists of `type name[size] = something`, where `something` is optional.
