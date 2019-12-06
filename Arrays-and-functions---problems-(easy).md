@@ -29,7 +29,7 @@ expected output:
 ```
 ***
 
-## Problem 2. Swap again
+### Problem 2. Swap again
 **a)**\
 Write a function `swap(a, b)` that swaps two values. 
 
