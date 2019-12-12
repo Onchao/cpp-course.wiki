@@ -6,6 +6,7 @@ Many people unconsciously use it for arranging cards in their hand in some order
 
 In most the cases it is the best sorting algorithm for small sizes of arrays. 
 
+Full implementation:
 ``` c++
 void insertsort(int* arr, int n)  
 {  
