@@ -27,3 +27,5 @@ void insertsort(int* arr, int n)
 }  
 
 ```
+
+## Binary search
