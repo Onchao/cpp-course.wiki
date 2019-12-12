@@ -39,6 +39,8 @@ Does it work? Print values in every possible place to see what is happening. How
 **c)**\
 Implement a swap that doesn't use a temporary value. Can it fail?
 
+*** 
+
 ### Problem 3. Prime numbers
 **a)**\
 Write a function that checks if a non-negative integer is prime. It should return `true` for prime numbers and `false` for others. Check how many prime numbers are there between 0 and 100. Your program should say that it is `25`.
@@ -54,3 +56,5 @@ Is it getting slow? How to do it faster?
 
 **c)**\
 Implement Eratosthenes sieve to solve the problem.
+
+***
