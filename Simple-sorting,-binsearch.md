@@ -1,0 +1,27 @@
+# Simple sorting, binsearch
+
+## Insert Sort
+
+Many people unconsciously use it for arranging cards in their hand in some order. On their hand, they keep everything sorted and they pick up one by one cards from the table to insert it in the proper position.
+
+In most the cases it is the best sorting algorithm for small sizes of arrays. 
+
+``` c++
+void insertsort(int* arr, int n)  
+{  
+    int j;
+    for (int i = 1; i < n; i++) // in [0, i-1] everything is sorted
+    {
+        int tmp = arr[i]; // tmp is first value that can be smaller than previous elements
+        j = i - 1;
+       
+        while (j >= 0 && arr[j] > tmp) // index j must be within table AND we look for first element smaller than tmp 
+        {  
+            arr[j + 1] = arr[j]; // we move subarray by one position
+            j = j - 1;
+        }  
+        arr[j + 1] = tmp; // we have to insert tmp value, which has been overwritten in the array
+    }  
+}  
+
+```
