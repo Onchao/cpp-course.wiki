@@ -2,7 +2,8 @@
 
 ### Problem 1. Tablecloths
 
-Kate wants to buy tablecloths for her multiple tables. For each table, she wants a tablecloth that has at least the same surface area but the smallest possible. Her tables are beautiful so tablecloth doesn't have to cover it entirely. Therefore she provides you only with areas of her tables. \
+Kate wants to buy tablecloths for her multiple tables. For each table, she wants a tablecloth that has at least the same surface area but the smallest possible. Her tables are beautiful so tablecloth doesn't have to cover it entirely. Therefore she provides you only with areas of her tables.
+
 Kate has `t` tables. You came to Bitland supermarket and you see `c` different tablecloths. You feel quite terrified that you can't buy just the biggest one for each table. Fortunately, Bitland has unlimited resources and each tablecloth has a different area. Implement an algorithm that will help you satisfy her needs.
 
 **Input:**\
@@ -42,9 +43,12 @@ You are an internet provider and you want to set up routers so that every house 
 Each of your routers has range `r`. It means that if a router is on position `5` then homes from position `5-r` to `5+r` will have access to the internet. \
 Find a minimum number of routers you have to setup.
 
-Input:\
+**Input:**\
 The first line consists of numbers `n`<=10^6 and `r` divided by a space.\
 The second line consists of `n` numbers which are positions of houses. 
+
+**Output:**\
+A single number, the minimum number of routers to setup.
 
 example input 1: 
 ```
