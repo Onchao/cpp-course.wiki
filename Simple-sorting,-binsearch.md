@@ -32,6 +32,7 @@ Complexity: `O(n^2)`
 ## Binary search
 **Binary search** or just **binsearch** is used to finding an index of an element in the array under the assumption that array is sorted.
 
+Name comes from making **binary** decisions. We find the middle element of an array and then compare it to element we are looking for. If they are not equal then we analyze the left or the right side of an array.
 ``` c++
 int binsearch(int* arr, int x, int n)
 {
