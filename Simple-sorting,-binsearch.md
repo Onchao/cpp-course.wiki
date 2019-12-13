@@ -2,7 +2,7 @@
 
 ## Insert Sort
 
-Many people unconsciously use it for arranging cards in their hand in some order. On the hand, they keep everything sorted and they pick up one by one card from the table to **insert** it in the proper position. Some people also call it **insert sort**.
+Many people unconsciously use it for arranging cards in their hand in some order. On the hand, they keep everything sorted and they pick up one by one card from the table to **insert** it in the proper position. Some people also call it **insertion sort**.
 
 In most the cases it is the best sorting algorithm for small sizes of arrays. 
 
