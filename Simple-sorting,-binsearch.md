@@ -11,21 +11,53 @@ Full implementation:
 ``` c++
 void insertsort(int* arr, int n)  
 {  
-    int j;
-    for (int i = 1; i < n; i++) // in [0, i-1] everything is sorted
-    {
-        int tmp = arr[i]; // tmp is first value that can be smaller than previous elements
-        j = i - 1;
+	int j;
+	for (int i = 1; i < n; i++) // in [0, i-1] everything is sorted
+	{
+		int tmp = arr[i]; // tmp is first value that can be smaller than previous elements
+		j = i - 1;
        
-        while (j >= 0 && arr[j] > tmp) // index j must be within table AND we look for first element smaller than tmp 
-        {  
-            arr[j + 1] = arr[j]; // we move subarray by one position
-            j = j - 1;
-        }  
-        arr[j + 1] = tmp; // we have to insert tmp value, which has been overwritten in the array
-    }  
+		while (j >= 0 && arr[j] > tmp) // index j must be within table AND we look for first element smaller than tmp 
+        	{  
+			arr[j + 1] = arr[j]; // we move subarray by one position
+			j = j - 1;
+        	}  
+		arr[j + 1] = tmp; // we have to insert tmp value, which has been overwritten in the array
+	}  
 }  
 
 ```
 
 ## Binary search
+
+``` c++
+int binsearchez(int* a, int x, int n)
+{
+	int l = 0;
+	int r = n - 1;
+	int m;
+
+	while (l <= r)
+	{
+		m = (l + r) / 2;
+		//cout << l << " " << m << " " << r << endl;
+
+		if (a[m] < x)
+		{
+			l = m + 1;
+		}
+		else if (a[m] == x)
+		{
+			return m;
+		}
+		else// if (a[m] > x)
+		{
+			r = m - 1;
+		}
+	}
+	return -1;
+}
+
+
+```
+
