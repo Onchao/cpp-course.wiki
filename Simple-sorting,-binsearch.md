@@ -19,7 +19,7 @@ void insertsort(int* arr, int n)
         while (j >= 0 && arr[j] > tmp) // index j must be within table AND we look for first element smaller than tmp 
         {  
             arr[j + 1] = arr[j]; // we move subarray by one position
-            j = j - 1;
+            j--;
         }  
         arr[j + 1] = tmp; // we have to insert tmp value, which has been overwritten in the array
     }
