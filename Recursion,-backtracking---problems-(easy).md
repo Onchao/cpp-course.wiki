@@ -21,4 +21,21 @@ For example, for arguments `2 3` your function should return `8` because `2*2*2 
 
 ***
 
-### Problem 4. 
+### Problem 4. Queens
+Find maximum number of chess queens that can be placed on `n` by `n` board so that they don't attack each other. Print the maximum number and example solution. Use `Q` for queen and `-` for no queen on that square. Input consists of single integer `n`. 
+
+Example input:
+```
+4
+```
+
+Expected output:
+```
+4
+-Q--
+---Q
+Q---
+--Q-
+
+```
+
