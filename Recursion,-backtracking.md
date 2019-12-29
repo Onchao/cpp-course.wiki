@@ -40,4 +40,72 @@ int main()
 
 The number of calls is growing exponentially. That's because we are calculating the same values multiple times.
 
- 
+## Backtracking
+
+``` c++
+#include <iostream>
+#include <iomanip> // setw( )
+#include <cstdlib> // system( )
+using namespace std;
+
+const int n = 5; // edit
+const bool printVeryVerySlowly = true; // edit
+
+int a[n][n] = { 0 };
+bool leave = false;
+
+void print()
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if(a[i][j] == 0) 
+                cout << setw(4) << "-";
+            else
+                cout << setw(4) << a[i][j];
+        }
+        cout << endl;
+    }
+}
+
+
+void knight(int x, int y, int k)
+{
+    if (x < 0 || y < 0 || y >= n || x >= n || a[x][y] != 0 || leave)
+        return;
+
+    a[x][y] = k;
+
+    if (printVeryVerySlowly)
+    {
+        print();
+        getchar();
+        if (system("cls")) system("clear");
+    }    
+
+    if (k == n * n)
+    {
+        print();
+        leave = true;
+        return;
+    }
+
+    knight(x + 1, y + 2, k + 1);
+    knight(x - 1, y + 2, k + 1);
+    knight(x + 1, y - 2, k + 1);
+    knight(x - 1, y - 2, k + 1);    
+    knight(x + 2, y + 1, k + 1);
+    knight(x - 2, y + 1, k + 1);
+    knight(x + 2, y - 1, k + 1);
+    knight(x - 2, y - 1, k + 1);
+
+    a[x][y] = 0;
+}
+
+int main()
+{
+    knight(0, 0, 1);
+    return 0;
+}
+```
