@@ -42,7 +42,9 @@ The number of calls is growing exponentially. That's because we are calculating 
 
 ## Backtracking
 
-**Backtracking** can be defined as a general algorithmic technique that considers searching every possible combination in order to solve a computational problem.
+**Backtracking** can be defined as a general algorithmic technique that considers searching every possible combination in order to solve a computational problem. 
+
+When the algorithm decides that this is not a solution, it will return **back** the same **track** to the last moment when everything was fine.
 
 The Knight’s tour problem ... The hamiltonian path ... to be continued ...
 
