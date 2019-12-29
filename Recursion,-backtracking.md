@@ -42,6 +42,10 @@ The number of calls is growing exponentially. That's because we are calculating 
 
 ## Backtracking
 
+**Backtracking** can be defined as a general algorithmic technique that considers searching every possible combination in order to solve a computational problem.
+
+The Knight’s tour problem ... The hamiltonian path ... to be continued ...
+
 ``` c++
 #include <iostream>
 #include <iomanip> // setw( )
