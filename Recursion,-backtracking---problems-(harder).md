@@ -2,7 +2,7 @@
 
 ### Problem 1. Paths 
 
-Find the number of paths from `(0,0)` to `(n,n)` when you can only move by vector `(0,1)` or `(1,0)`. Implement recursive, non-recursive (dynamic programming), and closed-form approach. Input consists of single integer `n`.
+Find the number of paths from `(0,0)` to `(n,n)` assuming you can only move by vector `(0,1)` or `(1,0)`. Implement recursive, non-recursive (dynamic programming), and closed-form approach. Input consists of single integer `n`.
 
 Example input 1: `3` \
 Expected output 1:`20`
