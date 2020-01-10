@@ -46,8 +46,9 @@ The number of calls is growing exponentially. That's because we are calculating 
 
 When the algorithm decides that this is not a solution, it will return **back** the same **track** to the last moment when everything was fine.
 
-The Knight’s tour problem ... The hamiltonian path ... to be continued ...
+A good example is The Knight’s tour problem. We have a chess knight is in the top left corner of `n*n` board and using legal moves we would like to visit each tile exactly once. It is a special case of the Hamiltonian path (path in a graph that visits each vertex exactly once) on a graph where tiles are vertices and edges are all legal knight moves.
 
+The algorithm checks every possible move and prints a solution if it exists.
 ``` c++
 #include <iostream>
 #include <iomanip> // setw( )
