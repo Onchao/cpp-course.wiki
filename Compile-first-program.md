@@ -23,4 +23,3 @@ The above code should be automatically added to the project in `main.cpp` file.
 To run your first program simply click: `Build` -> `Run` -> `Yes`
 
 ## 3. Admire
-If it doesn't work, nothing will. `:)`
